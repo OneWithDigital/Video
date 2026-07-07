@@ -1,0 +1,10 @@
+scratch/
+output/
+.render_tmp/
+*.mp4
+*.wav
+*.ass
+*.words.json
+__pycache__/
+*.pyc
+.claude/settings.local.json
