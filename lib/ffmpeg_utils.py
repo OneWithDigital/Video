@@ -81,7 +81,7 @@ def build_filter_chain(mode, out_w, out_h, ass_path, hook_text, hook_duration):
             f"split=2[bg][fg];"
             f"[bg]scale={out_w}:{out_h}:force_original_aspect_ratio=increase,"
             f"crop={out_w}:{out_h},gblur=sigma=25[bgblur];"
-            f"[fg]scale={out_w}:-2:force_original_aspect_ratio=decrease[fgs];"
+            f"[fg]scale={out_w}:{out_h}:force_original_aspect_ratio=decrease[fgs];"
             f"[bgblur][fgs]overlay=(W-w)/2:(H-h)/2,{subs}{hook}"
         )
 
